@@ -1,0 +1,4 @@
+python-telegram-bot>=21.0
+openai>=1.40.0
+exa-py>=1.0.0
+python-dotenv>=1.0.0
